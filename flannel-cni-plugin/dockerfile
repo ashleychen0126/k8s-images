@@ -1,0 +1,1 @@
+FROM docker.io/flannel/flannel-cni-plugin:实际版本号
