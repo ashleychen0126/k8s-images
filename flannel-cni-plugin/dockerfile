@@ -1,1 +1,1 @@
-FROM docker.io/flannel/flannel-cni-plugin:实际版本号
+FROM docker.io/flannel/flannel-cni-plugin:v1.10.0-flannel1
